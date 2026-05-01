@@ -144,7 +144,7 @@
    "type": "Link"
   }
  ],
- "modified": "2023-05-24 14:47:22.597974",
+ "modified": "2026-04-08 11:05:05.477239",
  "modified_by": "Administrator",
  "module": "Quality Management",
  "name": "Quality",
@@ -154,8 +154,15 @@
  "public": 1,
  "quick_lists": [],
  "restrict_to_domain": "",
- "roles": [],
- "sequence_id": 9.0,
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Administrator"
+  }
+ ],
+ "sequence_id": 15.0,
  "shortcuts": [
   {
    "color": "Grey",

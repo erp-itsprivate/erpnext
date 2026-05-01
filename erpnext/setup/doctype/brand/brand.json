@@ -8,6 +8,7 @@
  "document_type": "Setup",
  "engine": "InnoDB",
  "field_order": [
+  "company",
   "brand",
   "image",
   "description",
@@ -50,19 +51,32 @@
    "fieldtype": "Attach Image",
    "hidden": 1,
    "label": "Image"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
   }
  ],
  "icon": "fa fa-certificate",
  "idx": 1,
  "image_field": "image",
  "links": [],
- "modified": "2024-08-20 14:10:21.377962",
+ "modified": "2026-02-11 13:29:15.329595",
  "modified_by": "Administrator",
  "module": "Setup",
  "name": "Brand",
  "naming_rule": "By fieldname",
  "owner": "Administrator",
  "permissions": [
+  {
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "CRM Sales User"
+  },
   {
    "create": 1,
    "delete": 1,
@@ -106,7 +120,9 @@
   }
  ],
  "quick_entry": 1,
+ "row_format": "Dynamic",
  "show_name_in_global_search": 1,
  "sort_field": "modified",
- "sort_order": "ASC"
+ "sort_order": "ASC",
+ "states": []
 }
